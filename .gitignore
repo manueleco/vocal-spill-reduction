@@ -1,0 +1,7 @@
+# Only the public sources and documentation belong in this repository.
+*
+!/.gitignore
+!/README.md
+!/vocal_spill.py
+!/test_vocal_spill.py
+!/requirements.txt
